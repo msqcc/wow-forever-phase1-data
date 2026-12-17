@@ -31,7 +31,14 @@ function readJson(filename) {
 
 // 1. tier1-tokens.csv
 const tokens = readJson("tier1-tokens.json");
-const npcLabel = `${tokens.turnInNpc.name} (${tokens.turnInNpc.zone} ${tokens.turnInNpc.coordinates})`;
+const coords = tokens.turnInNpc.coordinates;
+const coordText =
+  typeof coords === "string"
+    ? coords
+    : coords && typeof coords === "object"
+      ? `${coords.x}, ${coords.y}`
+      : "68.6, 47.7";
+const npcLabel = `${tokens.turnInNpc.name} (${tokens.turnInNpc.zone} ${coordText})`;
 writeCsv(
   "tier1-tokens.csv",
   [
