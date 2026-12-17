@@ -1,0 +1,188 @@
+{
+  "$schema_version": "1.0.0",
+  "dataset": "wow-forever-phase1-attunements",
+  "game": "World of Warcraft: Forever",
+  "phase": "Phase 1",
+  "source": "https://prepforever.com/attunements",
+  "license": "MIT",
+  "onyxia": {
+    "raidName": "Onyxia's Lair (40-Player)",
+    "requiredItem": "Drakefire Amulet",
+    "accountWide": false,
+    "rules": [
+      "Keep Drakefire Amulet in your bags to enter Onyxia's Lair (does not need to be equipped).",
+      "Attunement is per-character, not account-wide.",
+      "Onyxia Scale Cloak recommended for tanks and melee.",
+      "Rallying Cry of the Dragonslayer persists inside 5-player BRD, LBRS, and UBRS to speed up attunement runs."
+    ],
+    "allianceSteps": [
+      {
+        "id": "ally-1",
+        "step": 1,
+        "quest": "Dragonkin Menace",
+        "npcAndZone": "Helendis Riverhorn · Morgan's Vigil (Burning Steppes)",
+        "detail": "Kill Black Broodlings, Dragonspawn, Wyrmkin, and Drakes in Burning Steppes and return to Helendis Riverhorn."
+      },
+      {
+        "id": "ally-2",
+        "step": 2,
+        "quest": "The True Masters (Delivery Loop)",
+        "npcAndZone": "Lakeshire → Stormwind Keep → Marshal Maxwell (Burning Steppes)",
+        "detail": "Deliver letters to Magistrate Solomon (Redridge), Highlord Bolvar Fordragon & Lady Katrana Prestor (Stormwind Keep), then back to Marshal Maxwell."
+      },
+      {
+        "id": "ally-3",
+        "step": 3,
+        "quest": "Marshal Windsor → Abandoned Hope",
+        "npcAndZone": "Blackrock Depths (BRD Prison Wing) → Burning Steppes",
+        "detail": "Enter BRD, locate Marshal Windsor in the detention block, then report back to Marshal Maxwell in Morgan's Vigil."
+      },
+      {
+        "id": "ally-4",
+        "step": 4,
+        "quest": "A Crumpled Up Note",
+        "npcAndZone": "Blackrock Depths (BRD Trash Mobs)",
+        "detail": "Loot the random drop 'A Crumpled Up Note' off BRD mobs near the prison/arena, accept the quest, and turn it in to Marshal Windsor."
+      },
+      {
+        "id": "ally-5",
+        "step": 5,
+        "quest": "A Shred of Hope",
+        "npcAndZone": "General Angerforge & Golem Lord Argelmach (BRD)",
+        "detail": "Loot Marshal Windsor's Lost Information from both Angerforge and Argelmach inside BRD, then return to Windsor."
+      },
+      {
+        "id": "ally-6",
+        "step": 6,
+        "quest": "Jail Break!",
+        "npcAndZone": "Blackrock Depths Escort",
+        "detail": "Clear prison block mobs first, then escort Marshal Windsor through the cell block and out of BRD. Return to Marshal Maxwell."
+      },
+      {
+        "id": "ally-7",
+        "step": 7,
+        "quest": "Stormwind Rendezvous → The Great Masquerade",
+        "npcAndZone": "Stormwind City Gates → Stormwind Keep",
+        "detail": "Meet Reginald Windsor at the Stormwind gates and escort him into Stormwind Keep to unmask Lady Katrana Prestor (Onyxia)."
+      },
+      {
+        "id": "ally-8",
+        "step": 8,
+        "quest": "The Dragon's Eye",
+        "npcAndZone": "Haleh · Mazthoril (Winterspring)",
+        "detail": "Enter the Mazthoril cave in southern Winterspring and step onto the blue rune to teleport up to Haleh on the mountain peak."
+      },
+      {
+        "id": "ally-9",
+        "step": 9,
+        "quest": "Drakefire Amulet (UBRS Finale)",
+        "npcAndZone": "General Drakkisath · Upper Blackrock Spire (UBRS)",
+        "detail": "Defeat General Drakkisath, loot Blood of the Black Dragon Champion, and return to Haleh for your Drakefire Amulet (keep in bags — does not need to be equipped)."
+      }
+    ],
+    "hordeSteps": [
+      {
+        "id": "horde-1",
+        "step": 1,
+        "quest": "Warlord's Command",
+        "npcAndZone": "Warlord Goretooth · Kargath (Badlands) → LBRS",
+        "detail": "Kill Highlord Omokk, War Master Voone, and Overlord Wyrmthalak in Lower Blackrock Spire (LBRS) and loot Important Blackrock Documents."
+      },
+      {
+        "id": "horde-2",
+        "step": 2,
+        "quest": "Eitrigg's Wisdom",
+        "npcAndZone": "Eitrigg · Valley of Wisdom (Orgrimmar)",
+        "detail": "Speak with Eitrigg in Thrall's chamber inside Grommash Hold, then talk to Warchief Thrall."
+      },
+      {
+        "id": "horde-3",
+        "step": 3,
+        "quest": "For The Horde! → What the Wind Carries",
+        "npcAndZone": "Warchief Rend Blackhand (UBRS) → Thrall (Orgrimmar)",
+        "detail": "Kill Rend Blackhand in Upper Blackrock Spire (UBRS), return his head to Thrall, and listen to his speech."
+      },
+      {
+        "id": "horde-4",
+        "step": 4,
+        "quest": "The Champion of the Horde",
+        "npcAndZone": "Rexxar · Desolace / Feralas Road",
+        "detail": "Track down Rexxar patrolling the road between northern Desolace and southern Feralas."
+      },
+      {
+        "id": "horde-5",
+        "step": 5,
+        "quest": "The Testament of Rexxar → Oculus Illusions",
+        "npcAndZone": "Myranda the Hag (Western Plaguelands) → UBRS",
+        "detail": "Speak with Myranda the Hag and collect 20 Black Dragonspawn Eyes inside UBRS to receive the Amulet of Draconic Subversion."
+      },
+      {
+        "id": "horde-6",
+        "step": 6,
+        "quest": "Emberstrife & The Test of Skulls",
+        "npcAndZone": "Dustwallow Marsh → Swamp / Tanaris / Wetlands / Winterspring",
+        "detail": "Equip the disguise amulet to talk to Emberstrife, then defeat Scryer, Somnus, Chronalis, and Axtroz and return their skulls."
+      },
+      {
+        "id": "horde-7",
+        "step": 7,
+        "quest": "Ascension... → Blood of the Black Dragon Champion",
+        "npcAndZone": "Rexxar → General Drakkisath (UBRS) → Rexxar",
+        "detail": "Bring the Dull Drakefire Amulet to Rexxar, kill General Drakkisath in UBRS for his blood, and turn in to Rexxar for your Drakefire Amulet."
+      }
+    ]
+  },
+  "barrowDeeps": {
+    "raidName": "The Barrow Deeps (10-Player)",
+    "entryAttunementRequired": false,
+    "hiddenWingUnlockItem": "Brooch of the Wardens",
+    "hiddenBosses": [
+      "Del'lynar Songwood",
+      "Ravus & Darlissa",
+      "Sonya Darkhallow"
+    ],
+    "summary": "No entry attunement is required for the 5 open bosses. Combine all 5 Corrupted Shards to forge Brooch of the Wardens and unlock the 3 hidden bosses.",
+    "shards": [
+      {
+        "id": "shard-chillhowl",
+        "item": "Corrupted Chillhowl Shard",
+        "boss": "Chillhowl",
+        "wing": "Barrow Deeps (Open Wing)",
+        "notableDrops": ["Chillhowl's Dominion (ilvl 75)", "Crystalstring Hornbow", "Snowrunners"]
+      },
+      {
+        "id": "shard-dreadspinner",
+        "item": "Corrupted Dreadspinner Shard",
+        "boss": "Khalith the Dreadspinner",
+        "wing": "Barrow Deeps (Open Wing)",
+        "notableDrops": ["Broodweaver's Sabatons (ilvl 75)", "Gallowsbough", "The Hanging Thread"]
+      },
+      {
+        "id": "shard-amethrax",
+        "item": "Corrupted Amethrax Shard",
+        "boss": "Amethrax",
+        "wing": "Barrow Deeps (Open Wing)",
+        "notableDrops": ["Ring of Violet Diamonds", "Garb of Endless Gleam"]
+      },
+      {
+        "id": "shard-tangleclaw",
+        "item": "Corrupted Tangleclaw Shard",
+        "boss": "Elder Tangleclaw",
+        "wing": "Barrow Deeps (Open Wing)",
+        "notableDrops": ["Blackmaw Chopper", "The Tangleclaw", "Totem of Elders"]
+      },
+      {
+        "id": "shard-sorrow",
+        "item": "Corrupted Sorrowful Shard",
+        "boss": "Well of Sorrow",
+        "wing": "Barrow Deeps (Open Wing)",
+        "notableDrops": ["Breastplate of the Drowned Moon"]
+      }
+    ]
+  },
+  "hyjalSummit": {
+    "raidName": "Hyjal Summit (20-Player)",
+    "entryAttunementRequired": false,
+    "summary": "Zero attunement required — walk straight in at Mount Hyjal. Frost and Nature resistance prep recommended for progression encounters such as Anara Chillwind and Council of Thorns."
+  }
+}

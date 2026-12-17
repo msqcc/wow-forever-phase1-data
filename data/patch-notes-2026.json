@@ -1,0 +1,209 @@
+{
+  "$schema_version": "1.0.0",
+  "dataset": "wow-forever-patch-notes-2026",
+  "game": "World of Warcraft: Forever",
+  "dateRange": {
+    "start": "2026-11-04",
+    "end": "2026-12-15"
+  },
+  "source": "https://prepforever.com/patch-notes",
+  "license": "MIT",
+  "patches": [
+    {
+      "id": "patch-2026-12-15",
+      "date": "2026-12-15",
+      "title": "Healer Tuning & PvP Polish Hotfix",
+      "category": "Class Balance",
+      "scope": ["paladin", "priest", "shaman"],
+      "changes": [
+        {
+          "target": "Paladin — Holy Shock & Oath of Light",
+          "type": "buff",
+          "summary": "Holy Shock base healing before spell power increased by 100%. Oath of Light now costs 0 Mana, grants up to +600 bonus to Holy Shock, and +100% bonus to Flash of Light."
+        },
+        {
+          "target": "Paladin — Infusion of Light & Illumination",
+          "type": "buff",
+          "summary": "Infusion of Light charges removed (reduces Holy Light cast time by 1s for the full 15s). Illumination mana refund increased from 50% to 70%."
+        },
+        {
+          "target": "Priest — Soul Warding, Penance & Power Infusion",
+          "type": "buff",
+          "summary": "Soul Warding PW:S mana discount increased from 15% to 60%. Penance base healing increased by 100%. Power Infusion now also applies to the Priest and boosts Power Word: Shield."
+        },
+        {
+          "target": "Shaman — Riptide & Chain Heal",
+          "type": "buff",
+          "summary": "Riptide cooldown cut from 12s to 8s, spell power scaling raised to 20% per tick, added an initial tick on cast, and Chain Heal synergy bonus bumped to 50%."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-12-11",
+      "date": "2026-12-11",
+      "title": "Consumable Overhaul & 6-City World Buff Broadcast",
+      "category": "Consumables & World Buffs",
+      "scope": ["consumables", "world-buffs", "raids"],
+      "changes": [
+        {
+          "target": "Stat Elixirs",
+          "type": "buff",
+          "summary": "All 30-minute stat-increase elixirs doubled to 1 hour duration (existing 1-hour utility elixirs unchanged)."
+        },
+        {
+          "target": "Winterfall & Distilled Firewater",
+          "type": "buff",
+          "summary": "Duration increased from 20 minutes to 30 minutes."
+        },
+        {
+          "target": "Endgame Flask Recipes",
+          "type": "system",
+          "summary": "Reduced rare herb and oil requirements for Flask of the Titans, Flask of Distilled Wisdom, and Flask of Supreme Power."
+        },
+        {
+          "target": "Capital City World Buff Spread",
+          "type": "system",
+          "summary": "Public head drops (including Rallying Cry of the Dragonslayer) now trigger across all 6 capital cities to prevent Stormwind/Orgrimmar lag bottlenecks. World buffs still strip inside raids."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-12-09",
+      "date": "2026-12-09",
+      "title": "Phase 1 Raid Launch: Barrow Deeps, Hyjal Summit & Onyxia",
+      "category": "Raid Launch",
+      "scope": ["raids", "warrior", "paladin", "hunter", "rogue", "priest", "shaman", "mage", "warlock", "druid"],
+      "changes": [
+        {
+          "target": "The Barrow Deeps (10-Player)",
+          "type": "system",
+          "summary": "Opened 8-boss raid beneath Mount Hyjal (5 open shard bosses + 3 hidden bosses via Brooch of the Wardens) dropping ilvl 65–75 gear."
+        },
+        {
+          "target": "Hyjal Summit (20-Player)",
+          "type": "system",
+          "summary": "Opened 13-boss raid dropping Tier 1 Shoulders (Kathris), Chest (Wild King), Boots (Tracker Stillwind), and Taldramir legendary staff components."
+        },
+        {
+          "target": "Onyxia's Lair (40-Player)",
+          "type": "system",
+          "summary": "Reworked to drop Tier 1 Corrupted Helm tokens (Warden / Sentinel / Harbinger) redeemed via 'The Eyes of the Spire' in Mount Hyjal + UBRS."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-12-07",
+      "date": "2026-12-07",
+      "title": "Pre-Raid Class Balance & Stamina Scaling Overhaul",
+      "category": "Class Balance",
+      "scope": ["hunter", "rogue", "paladin", "druid", "warrior", "consumables"],
+      "changes": [
+        {
+          "target": "Global Stamina & Recovery",
+          "type": "system",
+          "summary": "Stamina above 20 now grants 15 HP per point (up from 10), raising max-level HP by ~35%. Bandages, potions, and food healing increased by 25%."
+        },
+        {
+          "target": "Hunter — Raid Tuning Pass",
+          "type": "nerf",
+          "summary": "Arcane Shot damage reduced ~30%, Volley placed on a 30s cooldown, Trueshot Aura & Hunter's Mark AP trimmed, and pet auto-attack -20% (offset by +25% pet survivability)."
+        },
+        {
+          "target": "Rogue — Poison & Finisher Buffs",
+          "type": "buff",
+          "summary": "Poison damage boosted up to +35% alongside direct buffs to Eviscerate, Garrote, Rupture, Mutilate, and Hemorrhage."
+        },
+        {
+          "target": "Tank Threat & Mitigation",
+          "type": "buff",
+          "summary": "Paladin Righteous Fury threat generation jumped from 33% to 80%, alongside threat and mitigation adjustments for Bear Druids and Prot Paladins."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-12-03",
+      "date": "2026-12-03",
+      "title": "Dire Maul Tribute Death-Drop Hotfix",
+      "category": "Consumables & World Buffs",
+      "scope": ["world-buffs"],
+      "changes": [
+        {
+          "target": "Dire Maul Tribute Buffs",
+          "type": "fix",
+          "summary": "Confirmed and fixed Dire Maul Tribute buffs (Fengus' Ferocity, Mol'dar's Moxie, Slip'kik's Savvy) so they properly clear upon player death."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-11-25",
+      "date": "2026-11-25",
+      "title": "Balance Druid Rework & Class Set Fixes",
+      "category": "Class Balance",
+      "scope": ["druid", "priest", "warlock"],
+      "changes": [
+        {
+          "target": "Balance Druid Talent Tree Rework",
+          "type": "rework",
+          "summary": "Improved Wrath renamed to Starlight Wrath (also cuts Starfire cast time); Improved Moonfire became Moon and Stars (Starfire pushback protection); Moonfury replaced by Dreamstate; Genesis scales Hurricane & Tranquility."
+        },
+        {
+          "target": "Druid — Feralheart 4-Piece Fix",
+          "type": "fix",
+          "summary": "Fixed Feralheart 4pc to properly grant 4 Energy every 1 second for 5 seconds."
+        },
+        {
+          "target": "Priest & Warlock Spell Proc Fixes",
+          "type": "fix",
+          "summary": "Resolved Shadowform interactions with Chastise and fixed proc issues on Dark Inspiration and Intensity."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-11-23",
+      "date": "2026-11-23",
+      "title": "World Buff Raid Strip & 5-Man Persistence Hotfix",
+      "category": "Consumables & World Buffs",
+      "scope": ["world-buffs", "raids"],
+      "changes": [
+        {
+          "target": "World Buffs Inside Raids",
+          "type": "system",
+          "summary": "All 7 World Buffs are explicitly stripped upon zoning into raid instances, while persistence across loading screens, boats, zeppelins, and 5-player dungeons was restored."
+        },
+        {
+          "target": "Fengus' Ferocity & Sayge's Dark Fortune",
+          "type": "fix",
+          "summary": "Fixed scaling bug where Fengus' Ferocity (and Sayge's Dark Fortune) granted double intended stats."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-11-18",
+      "date": "2026-11-18",
+      "title": "Launch Economy, Respawn & Leveling Tuning",
+      "category": "Economy & System",
+      "scope": ["system"],
+      "changes": [
+        {
+          "target": "Auction House & Quest Respawns",
+          "type": "system",
+          "summary": "Lowered minimum Auction House deposit fees and smoothed early leveling quest mob respawn timers following the Nov 4 launch."
+        }
+      ]
+    },
+    {
+      "id": "patch-2026-11-04",
+      "date": "2026-11-04",
+      "title": "World of Warcraft: Forever Launch",
+      "category": "Economy & System",
+      "scope": ["system"],
+      "changes": [
+        {
+          "target": "Server Launch",
+          "type": "system",
+          "summary": "World of Warcraft: Forever launched on November 4, 2026, beginning Phase 1 leveling and pre-raid progression ahead of the December 9 raid openings."
+        }
+      ]
+    }
+  ]
+}

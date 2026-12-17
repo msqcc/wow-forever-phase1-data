@@ -1,0 +1,159 @@
+{
+  "$schema_version": "1.0.0",
+  "dataset": "wow-forever-consumables-dec11",
+  "game": "World of Warcraft: Forever",
+  "phase": "Phase 1",
+  "effectiveDate": "2026-12-11",
+  "source": "https://prepforever.com/raid-prep",
+  "license": "MIT",
+  "summaryRules": {
+    "statElixirs": "All 30-minute stat-increase elixirs doubled to 1 hour duration (existing 1-hour utility elixirs unchanged).",
+    "firewater": "Winterfall Firewater and Distilled Firewater duration increased from 20 minutes to 30 minutes.",
+    "flasks": "Reduced rare herb and oil requirements for Flask of the Titans, Flask of Supreme Power, and Flask of Distilled Wisdom; 2-hour duration persists through death.",
+    "protectionPotions": "Greater Elemental Protection Potions standardized to a 2-minute reactive duration (do not pre-pot 30 minutes early).",
+    "healingAndRecovery": "Dec 1–7 pre-raid tuning increased bandage, food, and potion healing/restore by 25%."
+  },
+  "consumables": [
+    {
+      "id": "flask-titans",
+      "name": "Flask of the Titans",
+      "category": "Flask",
+      "duration": "2 hours (persists through death)",
+      "roles": ["tank", "melee"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps"],
+      "foreverChange": "Dec 11 Hotfix: Reduced Gromsblood & Stonescale Oil crafting cost",
+      "recommendedQty": "1–2 per raid night",
+      "tip": "Mandatory for Main Tanks on Onyxia & Council of Thorns; synergies with 15 HP/Stam scaling."
+    },
+    {
+      "id": "flask-supreme-power",
+      "name": "Flask of Supreme Power",
+      "category": "Flask",
+      "duration": "2 hours (persists through death)",
+      "roles": ["caster"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps"],
+      "foreverChange": "Dec 11 Hotfix: Lowered Dreamfoil & rare herb requirements",
+      "recommendedQty": "1–2 per raid night",
+      "tip": "Top throughput consumable for Mage, Warlock, Shadow Priest, Elemental Shaman, and Balance Druid."
+    },
+    {
+      "id": "flask-distilled-wisdom",
+      "name": "Flask of Distilled Wisdom",
+      "category": "Flask",
+      "duration": "2 hours (persists through death)",
+      "roles": ["healer"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps"],
+      "foreverChange": "Dec 11 Hotfix: Lowered rare herb & crafting cost",
+      "recommendedQty": "1–2 per raid night",
+      "tip": "Huge mana pool boost for Hyjal progression fights like Anara Chillwind & Council of Thorns."
+    },
+    {
+      "id": "elixir-mongoose",
+      "name": "Elixir of the Mongoose",
+      "category": "Elixir",
+      "duration": "1 hour (doubled from 30m)",
+      "roles": ["melee", "ranged", "tank"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps", "dungeon-farm"],
+      "foreverChange": "Dec 11 Hotfix: Stat elixir duration doubled to 1 hour",
+      "recommendedQty": "3–4 per night",
+      "tip": "Core agility + crit elixir for Warriors, Rogues, Hunters, Feral Druids, and Enh Shamans."
+    },
+    {
+      "id": "elixir-giants",
+      "name": "Elixir of Giants / Juju Power",
+      "category": "Elixir",
+      "duration": "1 hour (doubled)",
+      "roles": ["melee", "tank"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps", "dungeon-farm"],
+      "foreverChange": "Dec 11 Hotfix: Stat elixir duration extended to 1 hour",
+      "recommendedQty": "3–4 per night",
+      "tip": "Stacks with Mongoose for Strength-scaling melee and tanks."
+    },
+    {
+      "id": "winterfall-firewater",
+      "name": "Winterfall Firewater / Distilled Firewater",
+      "category": "Elixir",
+      "duration": "30 minutes (up from 20m)",
+      "roles": ["melee", "tank"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps"],
+      "foreverChange": "Dec 11 Hotfix: Extended from 20 min to 30 min",
+      "recommendedQty": "6 per night",
+      "tip": "50% fewer stacks needed per raid night after the Dec 11 duration buff."
+    },
+    {
+      "id": "greater-arcane-elixir",
+      "name": "Greater Arcane Elixir / Elixir of Shadow or Firepower",
+      "category": "Elixir",
+      "duration": "1 hour (doubled)",
+      "roles": ["caster"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps", "dungeon-farm"],
+      "foreverChange": "Dec 11 Hotfix: 30m stat elixirs doubled to 1 hour",
+      "recommendedQty": "3–4 per night",
+      "tip": "Pair with school-specific elixirs (Greater Firepower / Shadow Power / Frost Power)."
+    },
+    {
+      "id": "mageblood-potion",
+      "name": "Mageblood Potion & Major Mana Potions",
+      "category": "Elixir",
+      "duration": "1 hour / Instant (+25% potion buff)",
+      "roles": ["healer", "caster"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps", "dungeon-farm"],
+      "foreverChange": "Dec 1–7 Patch: Potion & consumable healing/restore buffed +25%",
+      "recommendedQty": "3 Mageblood + 15–20 Major Mana",
+      "tip": "Use Major Mana Potions early on long Hyjal bosses so the cooldown rotates twice."
+    },
+    {
+      "id": "gfpp-reactive",
+      "name": "Greater Fire Protection Potion",
+      "category": "Protection",
+      "duration": "2 minutes (reactive)",
+      "roles": ["tank", "healer", "melee", "ranged", "caster"],
+      "raids": ["onyxia", "hyjal-summit"],
+      "foreverChange": "WoW Forever Rule: Standardized to 2-minute reactive duration",
+      "recommendedQty": "5–10 per night",
+      "tip": "Do NOT pre-pot 30 minutes before pull! Pop reactively right before Onyxia Phase 2 Deep Breath or Hyjal fire phases."
+    },
+    {
+      "id": "gfrpp-barrow",
+      "name": "Greater Frost / Nature Protection Potion",
+      "category": "Protection",
+      "duration": "2 minutes (reactive)",
+      "roles": ["tank", "healer", "melee", "ranged", "caster"],
+      "raids": ["barrow-deeps", "hyjal-summit"],
+      "foreverChange": "WoW Forever Rule: 2-minute reactive duration",
+      "recommendedQty": "3–5 per night",
+      "tip": "Bring Frost Protection for Chillhowl / Anara Chillwind and Nature Protection for Council of Thorns."
+    },
+    {
+      "id": "raid-food",
+      "name": "Blessed Sunfruit / Grilled Squid / Nightfin Soup / Runn Tum Tuber",
+      "category": "Food & Drink",
+      "duration": "10–15 minutes",
+      "roles": ["tank", "healer", "melee", "ranged", "caster"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps", "dungeon-farm"],
+      "recommendedQty": "10–20 per night",
+      "tip": "Pick Str/Agi food for physical DPS, Nightfin Soup (MP5) for healers, and Runn Tum Tuber for casters."
+    },
+    {
+      "id": "weapon-oils-stones",
+      "name": "Dense Sharpening Stone / Elemental Sharpening Stone / Brilliant Mana or Wizard Oil",
+      "category": "Weapon / Utility",
+      "duration": "30 minutes",
+      "roles": ["melee", "tank", "healer", "caster"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps"],
+      "recommendedQty": "4–6 charges",
+      "tip": "Horde melee: keep Main Hand empty for Windfury Totem and apply stone to Off-Hand only."
+    },
+    {
+      "id": "heavy-runecloth-bandages",
+      "name": "Heavy Runecloth Bandages & Major Healing Potions",
+      "category": "Protection",
+      "duration": "Instant / 8s channel",
+      "roles": ["tank", "healer", "melee", "ranged", "caster"],
+      "raids": ["onyxia", "hyjal-summit", "barrow-deeps", "dungeon-farm"],
+      "foreverChange": "Dec 1–7 Patch: Bandage & potion healing increased by 25%",
+      "recommendedQty": "20 Bandages + 5–10 Potions",
+      "tip": "Massive raid-saving self-heal value after the 25% bandage/potion buff."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Editor & temp
+.vscode/
+.idea/
+*.log
+node_modules/

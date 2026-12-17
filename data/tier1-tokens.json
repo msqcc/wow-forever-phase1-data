@@ -1,0 +1,178 @@
+{
+  "$schema_version": "1.0.0",
+  "dataset": "wow-forever-phase1-tier1-tokens",
+  "game": "World of Warcraft: Forever",
+  "phase": "Phase 1",
+  "source": "https://prepforever.com/tier-tokens",
+  "license": "MIT",
+  "turnInNpc": {
+    "name": "Loren Ravenlock",
+    "faction": "Neutral (Undead NPC)",
+    "zone": "Mount Hyjal",
+    "subzone": "Summit of Eternity (beside the tower mailbox near the flight point, not the inn mailbox)",
+    "coordinates": {
+      "x": 68.6,
+      "y": 47.7
+    },
+    "rules": [
+      "Pick up the cleansing quest from Loren Ravenlock before entering the required 5-player dungeon so boss quest items drop.",
+      "Dialogue choices such as Redemption vs Retribution do not lock your reward — you choose your exact class-spec Tier 1 piece at final turn-in."
+    ]
+  },
+  "tokenGroups": [
+    {
+      "id": "warden",
+      "name": "The Warden",
+      "classes": ["hunter", "mage", "druid"],
+      "description": "Shared across Hunter, Mage, and Druid. Choose your exact spec set piece when redeeming your Corrupted Tier 1 token."
+    },
+    {
+      "id": "sentinel",
+      "name": "The Sentinel",
+      "classes": ["paladin", "rogue", "priest"],
+      "description": "Shared across Paladin, Rogue, and Priest. High competition in 20-man Hyjal and 40-man Onyxia — plan Soft Reserves early."
+    },
+    {
+      "id": "harbinger",
+      "name": "The Harbinger",
+      "classes": ["warrior", "shaman", "warlock"],
+      "description": "Shared across Warrior, Shaman, and Warlock. Covers main tanks, melee DPS, casters, and Resto/Enhancement Shaman."
+    }
+  ],
+  "classes": [
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "color": "#C69B6D",
+      "tokenGroup": "harbinger",
+      "roles": ["tank", "melee"],
+      "specs": ["Arms", "Fury", "Protection"]
+    },
+    {
+      "id": "paladin",
+      "name": "Paladin",
+      "color": "#F48CBA",
+      "tokenGroup": "sentinel",
+      "roles": ["healer", "tank", "melee"],
+      "specs": ["Holy", "Protection", "Retribution"]
+    },
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "color": "#AAD372",
+      "tokenGroup": "warden",
+      "roles": ["ranged"],
+      "specs": ["Beast Mastery", "Marksmanship", "Survival"]
+    },
+    {
+      "id": "rogue",
+      "name": "Rogue",
+      "color": "#FFF468",
+      "tokenGroup": "sentinel",
+      "roles": ["melee"],
+      "specs": ["Assassination", "Combat", "Subtlety"]
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "color": "#F3F4F6",
+      "tokenGroup": "sentinel",
+      "roles": ["healer", "caster"],
+      "specs": ["Discipline", "Holy", "Shadow"]
+    },
+    {
+      "id": "shaman",
+      "name": "Shaman",
+      "color": "#2E8BFF",
+      "tokenGroup": "harbinger",
+      "roles": ["healer", "melee", "caster"],
+      "specs": ["Elemental", "Enhancement", "Restoration"]
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "color": "#3FC7EB",
+      "tokenGroup": "warden",
+      "roles": ["caster"],
+      "specs": ["Arcane", "Fire", "Frost"]
+    },
+    {
+      "id": "warlock",
+      "name": "Warlock",
+      "color": "#9482C9",
+      "tokenGroup": "harbinger",
+      "roles": ["caster"],
+      "specs": ["Affliction", "Demonology", "Destruction"]
+    },
+    {
+      "id": "druid",
+      "name": "Druid",
+      "color": "#FF7C0A",
+      "tokenGroup": "warden",
+      "roles": ["tank", "healer", "melee", "caster"],
+      "specs": ["Balance", "Feral", "Restoration"]
+    }
+  ],
+  "tokenSlots": [
+    {
+      "slot": "Helm",
+      "tokenPrefix": "Corrupted Helm",
+      "raidId": "onyxia",
+      "raidName": "Onyxia's Lair (40-Player)",
+      "boss": "Onyxia",
+      "ilvl": 65,
+      "questName": "The Eyes of the Spire",
+      "dungeon": "Upper Blackrock Spire (UBRS)",
+      "requiredItems": "Eye of Blackhand (Warchief Rend Blackhand) + Eye of Drakkisath (General Drakkisath)",
+      "turnInNote": "Pick up 'The Eyes of the Spire' from Loren Ravenlock in Mount Hyjal (68.6, 47.7), then loot Eye of Blackhand + Eye of Drakkisath in UBRS."
+    },
+    {
+      "slot": "Shoulders",
+      "tokenPrefix": "Corrupted Pauldrons",
+      "raidId": "hyjal-summit",
+      "raidName": "Hyjal Summit (20-Player)",
+      "boss": "Kathris the Haunted",
+      "ilvl": 65,
+      "questName": "The Weight of the World",
+      "dungeon": "Stratholme (Living + Undead)",
+      "requiredItems": "Mantle of the Grand Crusader (Baron Dathrohan / Living) + Shattered Pauldron of Rivendare (Baron Rivendare / Undead)",
+      "turnInNote": "Redeem at Summit of Eternity quartermaster (Loren Ravenlock) for your spec-specific Tier 1 shoulders."
+    },
+    {
+      "slot": "Chest",
+      "tokenPrefix": "Corrupted Chestguard",
+      "raidId": "hyjal-summit",
+      "raidName": "Hyjal Summit (20-Player)",
+      "boss": "The Wild King",
+      "ilvl": 65,
+      "questName": "Heart of Flesh, Heart of Stone",
+      "dungeon": "Shaper's Terrace / Endgame Dungeon Steps",
+      "requiredItems": "Complete Loren Ravenlock's cleansing quest requirements before turning in your Corrupted Chestguard token",
+      "turnInNote": "Redeem at Summit of Eternity quartermaster (Loren Ravenlock) for your spec-specific Tier 1 chestpiece."
+    },
+    {
+      "slot": "Boots",
+      "tokenPrefix": "Corrupted Boots",
+      "raidId": "hyjal-summit",
+      "raidName": "Hyjal Summit (20-Player)",
+      "boss": "Tracker Stillwind",
+      "ilvl": 65,
+      "questName": "The Path of Frost",
+      "dungeon": "Scholomance",
+      "requiredItems": "Collect the required Scholomance cleansing items with quest active, then return to Loren Ravenlock",
+      "turnInNote": "Redeem at Summit of Eternity quartermaster (Loren Ravenlock) for your spec-specific Tier 1 boots."
+    },
+    {
+      "slot": "Hands & Legs",
+      "tokenPrefix": "Barrow Deeps Tier / Offset",
+      "raidId": "barrow-deeps",
+      "raidName": "The Barrow Deeps (10-Player)",
+      "boss": "Locked Brooch Bosses & Progression Drops",
+      "ilvl": 65,
+      "questName": null,
+      "dungeon": "The Barrow Deeps (Brooch of the Wardens Unlock)",
+      "requiredItems": "Combine 5 Corrupted Shards from open bosses into Brooch of the Wardens to unlock the 3 hidden bosses (Del'lynar Songwood, Ravus & Darlissa, Sonya Darkhallow)",
+      "turnInNote": "Open bosses drop ilvl 65–75 offset gear + Corrupted Shards to forge Brooch of the Wardens and unlock the 3 hidden bosses."
+    }
+  ]
+}

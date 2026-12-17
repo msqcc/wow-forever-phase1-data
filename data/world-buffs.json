@@ -1,0 +1,126 @@
+{
+  "$schema_version": "1.0.0",
+  "dataset": "wow-forever-world-buffs",
+  "game": "World of Warcraft: Forever",
+  "phase": "Phase 1",
+  "source": "https://prepforever.com/world-buffs",
+  "license": "MIT",
+  "rulesTimeline": [
+    {
+      "date": "2026-11-23",
+      "summary": "All 7 World Buffs are stripped automatically upon entering raid instances; persistence restored across loading screens, boats, zeppelins, and 5-player dungeons; Fengus' Ferocity (and Sayge's Dark Fortune) 2x scaling bug fixed."
+    },
+    {
+      "date": "2026-12-03",
+      "summary": "Dire Maul Tribute buffs confirmed to properly clear upon player death."
+    },
+    {
+      "date": "2026-12-11",
+      "summary": "Public head turn-ins (including Rallying Cry of the Dragonslayer) broadcast simultaneously across all 6 capital cities (Stormwind, Ironforge, Darnassus, Orgrimmar, Undercity, Thunder Bluff) to prevent lag bottlenecks."
+    }
+  ],
+  "whereItWorks": [
+    {
+      "area": "Open World & 1–60 Leveling",
+      "status": "Works",
+      "allowed": true,
+      "note": "Huge speed boost for questing, alt leveling, and open-world gold farms."
+    },
+    {
+      "area": "5-Player Dungeons (UBRS, Strat, Scholo)",
+      "status": "Works",
+      "allowed": true,
+      "note": "Nov 23 hotfix restored persistence across loading screens, boats, and zeppelins — ideal for Tier 1 cleansing quests."
+    },
+    {
+      "area": "Battlegrounds (PvP)",
+      "status": "Works",
+      "allowed": true,
+      "note": "Remains active when zoning into battlegrounds unless lost on death."
+    },
+    {
+      "area": "Raid Instances (Onyxia, Barrow Deeps, Hyjal)",
+      "status": "Removed on Entry",
+      "allowed": false,
+      "note": "Explicitly stripped the moment you cross any Phase 1 raid portal."
+    }
+  ],
+  "buffs": [
+    {
+      "id": "rallying-cry-of-the-dragonslayer",
+      "name": "Rallying Cry of the Dragonslayer",
+      "stats": "+140 Attack Power, +5% Melee/Ranged Crit, +10% Spell Crit (2h)",
+      "source": "Head of Onyxia / Nefarian turn-in — broadcasts across ALL 6 capital cities (Dec 2026 hotfix).",
+      "raidStatus": "stripped",
+      "foreverNote": "Stripped on raid entry. Best leveling & 5-man dungeon speedrun buff in WoW: Forever.",
+      "steps": [
+        "Check your server Discord head-drop timer — you no longer need to crowd Stormwind or Orgrimmar.",
+        "Stand in Ironforge, Darnassus, Undercity, or Thunder Bluff to avoid lag; the Dec 2026 hotfix broadcasts the buff across all 6 capitals.",
+        "Use it to blast 5-man Pre-BiS / UBRS ('The Eyes of the Spire') runs or open-world farming — do NOT waste time banking it for raid portal entry."
+      ]
+    },
+    {
+      "id": "warchiefs-blessing",
+      "name": "Warchief's Blessing (Horde)",
+      "stats": "+300 HP, +15% Melee Haste, +10 MP5 (1h)",
+      "source": "Rend Blackhand turn-in (Horde capital cities).",
+      "raidStatus": "stripped",
+      "foreverNote": "Stripped on raid entry; persists through loading screens into 5-man dungeons since Nov 23.",
+      "steps": [
+        "Park your dungeon-farming alt in any Horde capital city before announced drops.",
+        "Pair with Dragonslayer for ultra-fast UBRS, Stratholme, and Scholomance clears."
+      ]
+    },
+    {
+      "id": "might-of-stormwind",
+      "name": "Might of Stormwind (Alliance)",
+      "stats": "+300 HP, +15% Melee Haste, +10 MP5 (1h)",
+      "source": "Alliance equivalent capital broadcast.",
+      "raidStatus": "stripped",
+      "foreverNote": "Stripped on raid entry; stays active across boats, portals, and 5-player instances.",
+      "steps": [
+        "Park your dungeon-farming alt in any Alliance capital city before announced drops.",
+        "Pair with Dragonslayer for ultra-fast UBRS, Stratholme, and Scholomance clears."
+      ]
+    },
+    {
+      "id": "spirit-of-zandalar",
+      "name": "Spirit of Zandalar",
+      "stats": "+15% All Stats, +10% Movement Speed (2h)",
+      "source": "Heart of Hakkar turn-in (when unlocked in later phases).",
+      "raidStatus": "stripped",
+      "foreverNote": "Explicitly included on the raid-instance strip list.",
+      "steps": []
+    },
+    {
+      "id": "songflower-serenade",
+      "name": "Songflower Serenade",
+      "stats": "+5% Crit, +15 All Stats (1h)",
+      "source": "Cleansed Songflower nodes in Felwood (Cenarion Plant Salve).",
+      "raidStatus": "dungeon-only",
+      "foreverNote": "Stripped on raid entry; strong for open-world farming & Strat/Scholo/UBRS clears.",
+      "steps": [
+        "Keep Cenarion Plant Salve in bags if farming Felwood herbs or Timbermaw rep.",
+        "Remember it survives boats, zeppelins, and 5-player dungeon portals in WoW: Forever."
+      ]
+    },
+    {
+      "id": "dire-maul-tribute",
+      "name": "Dire Maul Tribute Buffs (Fengus, Mol'dar, Slip'kik)",
+      "stats": "Fengus' Ferocity (AP), Mol'dar's Moxie (+15% Stam), Slip'kik's Savvy (+3% Spell Crit)",
+      "source": "Gordok Tribute run in Dire Maul North.",
+      "raidStatus": "stripped",
+      "foreverNote": "Nov 23 hotfix halved/fixed Fengus' Ferocity 2x scaling bug; Dec 3 hotfix confirmed Tribute buffs now drop on death. Stripped inside raids.",
+      "steps": []
+    },
+    {
+      "id": "sayges-dark-fortune",
+      "name": "Sayge's Dark Fortune (Darkmoon Faire)",
+      "stats": "+1%–10% Damage or Resistances (2h)",
+      "source": "Sayge at the Darkmoon Faire (Elwynn Forest / Mulgore).",
+      "raidStatus": "stripped",
+      "foreverNote": "Adjusted alongside Fengus' Ferocity on Nov 23 and stripped upon entering raid instances.",
+      "steps": []
+    }
+  ]
+}
