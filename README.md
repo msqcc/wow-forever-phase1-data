@@ -104,7 +104,7 @@ Every JSON file includes top-level provenance metadata:
 
 ```ts
 const BASE =
-  "https://raw.githubusercontent.com/emmacaort/wow-forever-phase1-data/main/data";
+  "https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/data";
 
 const res = await fetch(`${BASE}/phase1-raid-loot.json`);
 const { items } = await res.json();
@@ -124,7 +124,7 @@ console.log(shamanHyjalLoot.map((i: { name: string }) => i.name));
 import json
 import urllib.request
 
-url = "https://raw.githubusercontent.com/emmacaort/wow-forever-phase1-data/main/data/tier1-tokens.json"
+url = "https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/data/tier1-tokens.json"
 with urllib.request.urlopen(url) as resp:
     data = json.load(resp)
 
@@ -135,7 +135,7 @@ for group in data["tokenGroups"]:
 ### `curl` + `jq`
 
 ```bash
-curl -s https://raw.githubusercontent.com/emmacaort/wow-forever-phase1-data/main/data/consumables-dec11.json \
+curl -s https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/data/consumables-dec11.json \
   | jq '.consumables[] | select(.category == "Elixir") | {name, duration, foreverChange}'
 ```
 
