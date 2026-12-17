@@ -18,16 +18,33 @@ If you prefer filtering tables, saving Soft Reserve (SR) lists, or tracking prog
 
 ---
 
+## Google Sheets One-Line Import (`=IMPORTDATA`)
+
+Guild officers and raid leaders can pull live Phase 1 CSV tables directly into Google Sheets — paste any formula below into cell `A1`:
+
+```excel
+=IMPORTDATA("https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/exports/tier1-tokens.csv")
+=IMPORTDATA("https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/exports/phase1-raid-loot.csv")
+=IMPORTDATA("https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/exports/consumables-dec11.csv")
+=IMPORTDATA("https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/exports/world-buffs.csv")
+=IMPORTDATA("https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/exports/attunements-phase1.csv")
+=IMPORTDATA("https://raw.githubusercontent.com/msqcc/wow-forever-phase1-data/main/exports/patch-notes-2026.csv")
+```
+
+To regenerate all CSV exports locally after editing any JSON dataset: `node scripts/generate-csv.mjs`.
+
+---
+
 ## Dataset Inventory
 
-| File | Description | Interactive Companion |
-|---|---|---|
-| [`data/tier1-tokens.json`](data/tier1-tokens.json) | Tier 1 triads (`warden`, `sentinel`, `harbinger`), 9 classes, Loren Ravenlock `(68.6, 47.7)` turn-in NPC rules, and slot-by-slot cleansing quests | [Tier Tokens](https://prepforever.com/tier-tokens) |
-| [`data/phase1-raid-loot.json`](data/phase1-raid-loot.json) | Raid metadata and 28 Phase 1 loot entries across Onyxia's Lair (40m), The Barrow Deeps (10m), and Hyjal Summit (20m) | [Raid Loot](https://prepforever.com/raid-loot) |
-| [`data/consumables-dec11.json`](data/consumables-dec11.json) | Dec 11 consumable overhaul rules (1h elixirs, 30m Firewater, cheaper flasks, 2m reactive protection potions, +25% recovery) and 13 raid consumables | [Raid Prep](https://prepforever.com/raid-prep) |
-| [`data/world-buffs.json`](data/world-buffs.json) | All 7 World Buffs, Nov 23 raid-strip & 5-man persistence hotfix, Dec 3 Dire Maul death-drop fix, and Dec 11 6-city broadcast rules | [World Buffs](https://prepforever.com/world-buffs) |
-| [`data/patch-notes-2026.json`](data/patch-notes-2026.json) | Structured timeline of WoW: Forever patch notes and hotfixes from Nov 4 to Dec 15, 2026 | [Patch Notes](https://prepforever.com/patch-notes) |
-| [`data/attunements-phase1.json`](data/attunements-phase1.json) | Onyxia Drakefire Amulet steps (9 Alliance / 7 Horde), Barrow Deeps 5 Corrupted Shards (`Brooch of the Wardens`), and Hyjal Summit entry rules | [Attunements](https://prepforever.com/attunements) |
+| File | Description | CSV Export | Interactive Companion |
+|---|---|---|---|
+| [`data/tier1-tokens.json`](data/tier1-tokens.json) | Tier 1 triads (`warden`, `sentinel`, `harbinger`), 9 classes, Loren Ravenlock `(68.6, 47.7)` turn-in NPC rules, and slot-by-slot cleansing quests | [`tier1-tokens.csv`](exports/tier1-tokens.csv) | [Tier Tokens](https://prepforever.com/tier-tokens) |
+| [`data/phase1-raid-loot.json`](data/phase1-raid-loot.json) | Raid metadata and 42 Phase 1 loot entries across Onyxia's Lair (40m), The Barrow Deeps (10m), and Hyjal Summit (20m) | [`phase1-raid-loot.csv`](exports/phase1-raid-loot.csv) | [Raid Loot](https://prepforever.com/raid-loot) |
+| [`data/consumables-dec11.json`](data/consumables-dec11.json) | Dec 11 consumable overhaul rules (1h elixirs, 30m Firewater, cheaper flasks, 2m reactive protection potions, +25% recovery) and 13 raid consumables | [`consumables-dec11.csv`](exports/consumables-dec11.csv) | [Raid Prep](https://prepforever.com/raid-prep) |
+| [`data/world-buffs.json`](data/world-buffs.json) | All 7 World Buffs, Nov 23 raid-strip & 5-man persistence hotfix, Dec 3 Dire Maul death-drop fix, and Dec 11 6-city broadcast rules | [`world-buffs.csv`](exports/world-buffs.csv) | [World Buffs](https://prepforever.com/world-buffs) |
+| [`data/patch-notes-2026.json`](data/patch-notes-2026.json) | Structured timeline of WoW: Forever patch notes and hotfixes from Nov 4 to Dec 15, 2026 | [`patch-notes-2026.csv`](exports/patch-notes-2026.csv) | [Patch Notes](https://prepforever.com/patch-notes) |
+| [`data/attunements-phase1.json`](data/attunements-phase1.json) | Onyxia Drakefire Amulet steps (9 Alliance / 7 Horde), Barrow Deeps 5 Corrupted Shards (`Brooch of the Wardens`), and Hyjal Summit entry rules | [`attunements-phase1.csv`](exports/attunements-phase1.csv) | [Attunements](https://prepforever.com/attunements) |
 
 ---
 
